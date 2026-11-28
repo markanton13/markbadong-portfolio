@@ -54,7 +54,7 @@ export const markverseProjectStatus = {
   'learning-library': { status: 'Live portfolio demo · test integrations', district: 'Developer Studio' },
   'funnel-lab': { status: 'Live portfolio showcase', district: 'Client Studio' },
   'short-form-video': { status: 'Approved campaign reels · portfolio proof', district: 'Client Studio' },
-  'childcare-culture': { status: 'Owner-approved high-level website project', district: 'Client Studio' },
+  'childcare-culture': { status: 'Owner-confirmed GHL case study', district: 'Client Studio' },
   leaveflow: { status: 'Functional application · portfolio proof', district: 'Developer Studio' },
   'enterprise-assessment': { status: 'Internal workflow · sanitized proof only', district: 'Operations HQ' },
   'lilo-live': { status: 'Internal workflow proof · confidentiality review', district: 'Operations HQ' },
@@ -66,11 +66,11 @@ export const markverseProjectStatus = {
 
 export const clientStudioScope = {
   client: 'Childcare Culture & Co.',
-  role: 'Website implementation, responsive design, UX, and QA',
+  role: 'GoHighLevel website and systems implementation',
   engagement: 'Independent client project',
   specialization: 'GoHighLevel · Custom HTML/CSS · Responsive design · UX · QA',
-  title: 'Six-page responsive website implementation.',
-  summary: 'Mark implemented a six-page responsive website for Childcare Culture & Co. using GoHighLevel and custom HTML/CSS, with responsive design, user experience, and quality assurance.',
+  title: 'Nine-page website and connected GHL systems.',
+  summary: 'Mark built the nine-page v2 website and confirmed funnels, workflows, pipelines, forms, quiz, and community work. He also contributed workflow, design, and bug-fix work to shared assets.',
   website: 'https://childcarecultureco.com/',
 }
 

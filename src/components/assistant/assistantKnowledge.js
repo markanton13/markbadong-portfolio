@@ -292,10 +292,10 @@ export const roleKnowledge = [
     lead:
       'Yes. Mark has hands-on CRM and GoHighLevel implementation experience.',
     details:
-      'His approved experience includes the ongoing Childcare Culture & Co. website implementation, responsive page systems, custom navigation, program pages, custom HTML and CSS, mobile QA, forms, booking paths, and workflow-oriented CRM thinking.',
+      'His confirmed Childcare Culture & Co. work includes a nine-page GoHighLevel website, funnels, workflows, pipelines, forms, an assessment quiz, and a community group. Shared event and community work is credited as workflow and design contributions and bug fixes.',
     caution:
-      'The client project is still in progress, so it should be described as active hands-on implementation experience rather than a completed end-to-end GHL case study.',
-    sources: [{ label: 'Portfolio work section', href: '/#work' }],
+      'Do not claim unverified client outcomes or sole authorship of shared assets.',
+    sources: [{ label: 'Childcare Culture & Co. case study', href: '/projects/childcare-culture' }],
   },
   {
     id: 'bookkeeping',

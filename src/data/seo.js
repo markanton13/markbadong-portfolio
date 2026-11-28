@@ -195,6 +195,15 @@ export const pageSeo = {
       'Short-form video editing case study by Mark Anton, featuring three approved vertical promotional reels.',
     keywords: ['short-form video editing', 'Instagram Reels', 'CapCut Pro', 'vertical video', 'caption design', 'AI-assisted visuals', 'voiceover editing'],
   }),
+  childcareCulture: caseStudy({
+    key: 'childcare-culture',
+    name: 'Childcare Culture & Co.',
+    title: 'Childcare Culture & Co. GoHighLevel Case Study | Mark Anton',
+    description: 'A nine-page website and confirmed GoHighLevel work across funnels, workflows, pipelines, forms, a quiz, and community, with shared contributions identified separately.',
+    image: '/images/projects/childcare-culture/ghl-website-pages.png',
+    imageAlt: 'Childcare Culture and Co. website pages in GoHighLevel.',
+    keywords: ['GoHighLevel', 'website', 'funnels', 'CRM workflows', 'pipeline', 'forms', 'quiz', 'community'],
+  }),
   notFound: {
     title: 'Page Not Found | Mark Anton',
     description:

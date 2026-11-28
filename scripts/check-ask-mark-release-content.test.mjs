@@ -48,10 +48,10 @@ test('production artifact omits unapproved phone numbers while preserving email 
   assert.equal(/\bmailto:markantonbadong@gmail\.com/i.test(html), true, 'approved primary email route is missing')
 })
 
-test('production artifact retains only the owner-approved CCC&C website scope', () => {
+test('production artifact includes the expanded owner-confirmed CCC&C scope', () => {
   const text = artifactText(listFiles(dist))
-  for (const value of ['Childcare Culture & Co.', 'childcarecultureco.com', 'six-page', 'GoHighLevel', 'custom HTML/CSS']) {
+  for (const value of ['Childcare Culture & Co.', 'childcarecultureco.com', 'nine-page', 'GoHighLevel', 'Foundation First', 'shared assets']) {
     assert.equal(text.includes(value), true, `approved content missing: ${value}`)
   }
-  assert.equal(/Foundation First|Culture Club|Founding Cohort|90-Day Experience|Summit & sponsorship/i.test(text), false, 'unapproved CCC&C identifiers appeared in the artifact')
+  assert.equal(text.includes('Assets I contributed to'), true, 'shared attribution is missing')
 })
