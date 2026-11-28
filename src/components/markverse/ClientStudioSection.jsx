@@ -7,7 +7,7 @@ export function ClientStudioSection() {
         <p className="eyebrow">Client Studio · Independent work</p>
         <div>
           <h2 id="client-studio-heading">A responsive website, built for Childcare Culture &amp; Co.</h2>
-          <p>A six-page GoHighLevel implementation using custom HTML/CSS, with responsive design, UX, and QA.</p>
+          <p>A nine-page GoHighLevel website with connected funnels, workflows, pipelines, forms, and assessment.</p>
         </div>
       </div>
       <article className="client-studio-banner">
@@ -20,6 +20,7 @@ export function ClientStudioSection() {
           <h3>{clientStudioScope.role}</h3>
           <div className="client-studio-tags"><span>GoHighLevel</span><span>Custom HTML/CSS</span><span>Responsive design · UX · QA</span></div>
           <p>{clientStudioScope.summary}</p>
+          <p><a href="/projects/childcare-culture">Explore the case study <span aria-hidden="true">↗</span></a></p>
           <p><a href={clientStudioScope.website} target="_blank" rel="noreferrer">Visit childcarecultureco.com <span aria-hidden="true">↗</span></a></p>
         </div>
       </article>

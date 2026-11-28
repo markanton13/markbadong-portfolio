@@ -18,6 +18,7 @@ export default defineConfig({
         learningLibrary: resolve(projectRoot, 'projects/learning-library.html'),
         funnelLab: resolve(projectRoot, 'projects/funnel-lab.html'),
         shortFormVideo: resolve(projectRoot, 'projects/short-form-video.html'),
+        childcareCulture: resolve(projectRoot, 'projects/childcare-culture.html'),
       },
     },
   },

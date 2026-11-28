@@ -29,7 +29,7 @@ assert.match(bySlug.get('ledger').summary, /one friend/u)
 assert.doesNotMatch(bySlug.get('ledger').summary, /commercial-scale|revenue|satisfaction score/iu)
 const ccc = bySlug.get('childcare-culture')
 assert.equal(ccc.externalUrl, 'https://childcarecultureco.com/')
-assert.equal(ccc.caseStudyUrl, undefined)
+assert.equal(ccc.caseStudyUrl, '/projects/childcare-culture')
 
 const app = await readFile(new URL('../src/App.jsx', import.meta.url), 'utf8')
 const card = await readFile(new URL('../src/components/ProjectCard.jsx', import.meta.url), 'utf8')

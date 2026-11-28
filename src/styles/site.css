@@ -317,6 +317,13 @@ h1 em { font-style: normal; color: var(--blue); }
 .case-gallery-two { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 55px; }
 .case-gallery-tall .case-figure img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; }
 .case-gallery-two .case-figure figcaption { min-height: 38px; }
+.case-figure-grid, .case-detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-top: 40px; }
+.case-figure-grid .case-figure { align-self: start; }
+.case-detail-card { padding: 28px; border: 1px solid var(--line); border-radius: 20px; background: rgba(255,255,255,.35); }
+.case-detail-card h3 { margin: 0 0 18px; font-size: 22px; }
+.case-detail-card ul { margin: 0; padding-left: 20px; color: var(--muted); line-height: 1.7; }
+.case-detail-card li + li { margin-top: 8px; }
+@media (max-width: 700px) { .case-figure-grid, .case-detail-grid { grid-template-columns: 1fr; } }
 
 .case-section-dark { margin: 0; padding-inline: clamp(34px, 7vw, 90px); border-radius: var(--radius-lg); background: var(--ink); color: white; }
 .case-section-dark .case-section-heading .eyebrow { color: #aebdf1; }

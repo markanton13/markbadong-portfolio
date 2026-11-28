@@ -34,6 +34,9 @@ const LearningLibraryCaseStudy = lazy(() =>
 const FunnelLabCaseStudy = lazy(() =>
   import('./pages/FunnelLabCaseStudy').then((module) => ({ default: module.FunnelLabCaseStudy })),
 )
+const ChildcareCultureCaseStudy = lazy(() =>
+  import('./pages/ChildcareCultureCaseStudy').then((module) => ({ default: module.ChildcareCultureCaseStudy })),
+)
 const NotFoundPage = lazy(() =>
   import('./pages/NotFoundPage').then((module) => ({ default: module.NotFoundPage })),
 )
@@ -129,6 +132,7 @@ function App() {
   else if (pathname === '/projects/applylang') page = renderLazyPage(ApplyLangCaseStudy)
   else if (pathname === '/projects/learning-library') page = renderLazyPage(LearningLibraryCaseStudy)
   else if (pathname === '/projects/funnel-lab') page = renderLazyPage(FunnelLabCaseStudy)
+  else if (pathname === '/projects/childcare-culture') page = renderLazyPage(ChildcareCultureCaseStudy)
   else if (pathname === '/') page = <HomePage />
   else page = renderLazyPage(NotFoundPage)
 
