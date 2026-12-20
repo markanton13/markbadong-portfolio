@@ -69,6 +69,17 @@ export const featuredProjects = [
     githubUrl: 'https://github.com/markanton13/applylang',
   },
   {
+    slug: 'officelife',
+    name: 'OfficeLife',
+    eyebrow: 'Real-time 3D operations workspace',
+    summary: 'A role-based virtual office for training, coaching, attendance, and team coordination.',
+    outcome: 'A working prototype that links status changes to a shared 3D floor and puts AI-assisted actions behind human approval.',
+    role: 'Creator, product design and development',
+    tools: ['React', 'Three.js', 'Node.js', 'Socket.IO', 'SQLite'],
+    status: 'Working prototype',
+    caseStudyUrl: '/projects/officelife',
+  },
+  {
     slug: 'learning-library',
     name: 'Learning Library',
     eyebrow: 'Serverless interactive learning platform',
