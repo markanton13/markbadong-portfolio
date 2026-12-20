@@ -47,6 +47,7 @@ export const markverseSkillDomains = [
 ]
 
 export const markverseProjectStatus = {
+  officelife: { status: 'Working prototype' },
   'ask-mark': { status: 'Live portfolio feature · flagship project', district: 'Automation Lab' },
   personalvabot: { status: 'Windows beta', district: 'Automation Lab' },
   markhq: { status: 'Production', district: 'Automation Lab' },

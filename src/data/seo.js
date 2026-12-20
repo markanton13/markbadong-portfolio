@@ -68,7 +68,7 @@ function caseStudy({ key, name, title, description, image, imageAlt, keywords })
           headline: title,
           description,
           url,
-          image: `${siteUrl}${image}`,
+          ...(image ? { image: `${siteUrl}${image}` } : {}),
           author: { '@id': `${siteUrl}/#person` },
           creator: { '@id': `${siteUrl}/#person` },
           isPartOf: { '@id': `${siteUrl}/#website` },
@@ -89,6 +89,13 @@ function caseStudy({ key, name, title, description, image, imageAlt, keywords })
 }
 
 export const pageSeo = {
+  officelife: caseStudy({
+    key: 'officelife',
+    name: 'OfficeLife',
+    title: 'OfficeLife Case Study | Mark Anton',
+    description: 'OfficeLife is a prototype for real-time team operations in a 3D office, with role-based workflows and human approval for AI-assisted actions.',
+    keywords: ['Three.js', 'team operations', 'human approval', 'React', 'Socket.IO'],
+  }),
   home: {
     title: 'Mark Anton | Operations, Automation & Systems',
     description:

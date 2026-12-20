@@ -19,6 +19,7 @@ export default defineConfig({
         funnelLab: resolve(projectRoot, 'projects/funnel-lab.html'),
         shortFormVideo: resolve(projectRoot, 'projects/short-form-video.html'),
         childcareCulture: resolve(projectRoot, 'projects/childcare-culture.html'),
+        officelife: resolve(projectRoot, 'projects/officelife.html'),
       },
     },
   },
